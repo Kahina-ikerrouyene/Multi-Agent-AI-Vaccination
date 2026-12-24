@@ -11,7 +11,7 @@
 ![FAISS](https://img.shields.io/badge/FAISS-1E293B?style=for-the-badge&logo=meta&logoColor=60A5FA)
 ![Vision](https://img.shields.io/badge/Computer_Vision-1E293B?style=for-the-badge)
 
-**Agentic AI • Generative AI • Multi-Agent Systems • Automation**
+
 
 Projet universitaire — Master 2 Intelligence Artificielle  
 Centrale Lille & Université de Lille · 2026
